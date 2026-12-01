@@ -27,3 +27,42 @@ Necesitas **Python 3**. Algunos ejercicios usan bibliotecas adicionales; instala
 
 ```bash
 python -m pip install numpy matplotlib sympy pandas plotly simpy scipy psycopg2-binary
+```
+
+> 💡 No todos los scripts necesitan todos estos paquetes.
+
+## 🚀 Cómo ejecutar
+
+Abre una terminal en la carpeta del proyecto y ejecuta un archivo a la vez:
+
+```bash
+python ejercicio1.py
+python Jocelin/Proyecto.py
+```
+
+En Windows también puedes usar `py`:
+
+```powershell
+py ejercicio1.py
+```
+
+Algunos programas piden datos en la consola, muestran una gráfica o crean archivos de salida, como `riemann_plot.png` o `reservas.json`. 🎨
+
+---
+
+## 📝 Datos útiles
+
+- 📄 `data.csv` es opcional para `Jocelin/Proyecto.py`; si no existe, el programa usa datos de ejemplo.
+- 🛠️ Puedes revisar y cambiar los parámetros que aparecen al inicio de algunos scripts.
+- 🗃️ Los programas que usan PostgreSQL necesitan una base de datos configurada. Revisa los datos de conexión en el script correspondiente antes de ejecutarlo.
+- 🔤 Algunos archivos tienen espacios o nombres escritos de forma particular. Usa el nombre tal como aparece, por ejemplo `ejecicio 2.py`.
+
+---
+
+## 💫 ¡A explorar!
+
+Elige un tema, ejecuta un programa y prueba qué pasa al cambiar sus valores. Cada script es una oportunidad para practicar Python y descubrir algo nuevo. 🐍🔬
+
+---
+
+<p align="center">Hecho con 💜, curiosidad y Python</p>
